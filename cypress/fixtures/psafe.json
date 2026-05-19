@@ -1,0 +1,40 @@
+{
+  "baseUrl": "https://www.psafe.com/pt-br",
+  "produtos": {
+    "dfndrSecurity": {
+      "rota": "/dfndr-security/",
+      "titulo": "dfndr security",
+      "googlePlayUrl": "play.google.com",
+      "appStoreUrl": "apps.apple.com"
+    },
+    "vscanner": {
+      "rota": "/vscanner/",
+      "titulo": "VScanner"
+    },
+    "dfndrLab": {
+      "rota": "/dfndr-lab/",
+      "titulo": "dfndr lab"
+    }
+  },
+  "paginas": {
+    "home": "/",
+    "blog": "/blog/",
+    "ajuda": "/help/",
+    "termosDeUso": "/termos-de-uso/",
+    "politicaDePrivacidade": "/politica-de-privacidade/",
+    "contratoLicenca": "/contrato-de-licenca/",
+    "doNotSell": "/do-not-sell-my-personal-information/"
+  },
+  "textos": {
+    "taglinePrincipal": "PSafe",
+    "diferenciais": [
+      "cibersegurança",
+      "B2C",
+      "B2B",
+      "América Latina"
+    ]
+  },
+  "emails": {
+    "atendimento": "atendimento@psafe.com"
+  }
+}
