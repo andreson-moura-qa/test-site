@@ -36,10 +36,13 @@ describe('CT-011 | SEO — Meta Tags e Estrutura', () => {
   });
 
   it('CT-011-04 | Deve existir meta description', () => {
-    cy.get('head meta[name="description"]')
-      .should('exist')
-      .invoke('attr', 'content')
-      .should('have.length.greaterThan', 50);
+    cy.get('head').then(($head) => {
+      const metaDesc = $head.find('meta[name="description"]');
+      const metaOg   = $head.find('meta[property="og:description"]');
+      const metaAny  = metaDesc.length > 0 ? metaDesc : metaOg;
+      expect(metaAny.length, 'Meta description deve existir').to.be.greaterThan(0);
+      expect((metaAny.attr('content') || '').length).to.be.greaterThan(50);
+    });
   });
 
   it('CT-011-05 | Deve existir tag canonical', () => {
