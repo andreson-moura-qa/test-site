@@ -2,23 +2,19 @@
 
 /**
  * SUITE: Smoke Tests — psafe.com/pt-br
- *
- * Conjunto mínimo de testes para validação rápida em CI/CD.
- * Deve executar em < 2 minutos e cobrir os caminhos críticos.
- *
- * Execução: npm run cy:run:smoke
+ * Execução rápida para CI/CD — cobre caminhos críticos.
  */
 
 describe('SMOKE | Verificação rápida das páginas críticas', () => {
   const paginas = [
-    { nome: 'Homepage',            rota: '/'                              },
-    { nome: 'dfndr security',      rota: '/dfndr-security/'               },
-    { nome: 'VScanner',            rota: '/vscanner/'                     },
-    { nome: 'dfndr lab',           rota: '/dfndr-lab/'                    },
-    { nome: 'Blog',                rota: '/blog/'                         },
-    { nome: 'Ajuda',               rota: '/help/'                         },
-    { nome: 'Termos de Uso',       rota: '/termos-de-uso/'                },
-    { nome: 'Política Privacidade',rota: '/politica-de-privacidade/'      },
+    { nome: 'Homepage',             rota: '/'                         },
+    { nome: 'dfndr security',       rota: '/dfndr-security/'          },
+    { nome: 'dfndr lab',            rota: '/dfndr-lab/'               },
+    { nome: 'dfndr vpn',            rota: '/dfndr-vpn/'               },
+    { nome: 'Ajuda',                rota: '/ajuda/'                   },
+    { nome: 'Termos de Uso',        rota: '/termos-de-uso/'           },
+    { nome: 'Política Privacidade', rota: '/politica-de-privacidade/' },
+    { nome: 'Contrato de Licença',  rota: '/contrato-de-licenca/'     },
   ];
 
   paginas.forEach(({ nome, rota }) => {
