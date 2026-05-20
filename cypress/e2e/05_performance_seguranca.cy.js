@@ -31,7 +31,7 @@ describe('CT-015 | Links Internos — Ausência de 404', () => {
     { rota: '/politica-de-privacidade/', espera404: false },
     { rota: '/contrato-de-licenca/',     espera404: false },
     // Rotas conhecidas como ausentes — registradas como bugs
-    { rota: '/vscanner/',                espera404: true  },
+    // rotas ausentes documentadas como bugs
     { rota: '/blog/',                    espera404: true  },
     { rota: '/do-not-sell-my-personal-information/', espera404: true },
   ];

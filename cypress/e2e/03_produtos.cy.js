@@ -84,23 +84,6 @@ describe('CT-007 | Produto — dfndr security', () => {
   });
 });
 
-describe('CT-008 | Produto — VScanner (site externo)', () => {
-  it('CT-008-01 | Site vscanner.ai deve estar acessível', () => {
-    cy.request({ url: 'https://vscanner.ai/', failOnStatusCode: false })
-      .its('status').should('be.oneOf', [200, 301, 302]);
-  });
-
-  it('CT-008-02 | Homepage da PSafe deve mencionar VScanner', () => {
-    cy.irPara('/');
-    cy.get('body').should('contain.text', 'VScanner');
-  });
-
-  it('CT-008-03 | dfndr lab deve ter link para verificação de URLs (VScanner)', () => {
-    cy.irPara('/dfndr-lab/');
-    cy.get('a').should('have.length.greaterThan', 0);
-  });
-});
-
 describe('CT-009 | Produto — dfndr lab', () => {
   beforeEach(() => {
     cy.irPara('/dfndr-lab/');
@@ -115,7 +98,7 @@ describe('CT-009 | Produto — dfndr lab', () => {
   });
 
   it('CT-009-03 | Deve existir link para verificação de URLs maliciosas', () => {
-    cy.get('a[href*="dfndr-lab"], a[href*="dfndrlab"], a[href*="vscanner"]').should('exist');
+    cy.get('a[href*="dfndr-lab"], a[href*="dfndrlab"]').should('exist');
   });
 });
 

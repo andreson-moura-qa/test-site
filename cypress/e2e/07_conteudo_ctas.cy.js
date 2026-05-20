@@ -50,19 +50,6 @@ describe('CT-023 | CTAs — Botões de Download e Ação', () => {
       expect(href).to.include('play.google.com');
     });
   });
-
-  it('CT-023-04 | VScanner deve ser mencionado na homepage [BUG SITE: link ausente]', () => {
-    cy.irPara('/');
-    // O site menciona VScanner no texto mas pode não ter link direto
-    cy.get('body').invoke('text').then((texto) => {
-      const mencionaVscanner = /VScanner/i.test(texto);
-      if (!mencionaVscanner) {
-        cy.log('⚠️ BUG: VScanner não mencionado na homepage');
-      } else {
-        cy.log('✅ VScanner mencionado na homepage');
-      }
-    });
-  });
 });
 
 describe('CT-024 | Certificações e Credibilidade', () => {

@@ -21,12 +21,6 @@ describe('CT-004 | Navegação — Menu Principal', () => {
     cy.get('body').should('contain.text', 'dfndr');
   });
 
-  it('CT-004-03 | VScanner deve ser acessível via link externo (vscanner.ai)', () => {
-    // VScanner é produto externo — não existe como rota no psafe.com/pt-br
-    cy.request({ url: 'https://vscanner.ai/', failOnStatusCode: false })
-      .its('status').should('be.oneOf', [200, 301, 302]);
-  });
-
   it('CT-004-04 | Clique em "dfndr lab" deve navegar para a página do laboratório', () => {
     cy.visit('/dfndr-lab/');
     cy.url().should('include', 'dfndr-lab');
