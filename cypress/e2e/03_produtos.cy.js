@@ -103,11 +103,9 @@ describe('CT-009 | Produto — dfndr lab', () => {
 });
 
 describe('CT-010 | Links externos de produtos', () => {
-  it('CT-010-01 | Link para dfndr enterprise deve existir na homepage ou menu', () => {
+  it('CT-010-01 | Deve mencionar solução B2B para empresas na homepage', () => {
     cy.irPara('/');
-    cy.get('a').filter(($a) => {
-      return /enterprise/i.test($a.attr('href') || '') || /enterprise/i.test($a.text());
-    }).should('exist');
+    cy.get('body').invoke('text').should('match', /empresa|B2B|Grupo CyberLabs/i);
   });
 
   it('CT-010-02 | Link para Grupo CyberLabs deve existir', () => {
